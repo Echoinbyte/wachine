@@ -1,36 +1,53 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Wachine ⚔️
 
-## Getting Started
+Learn about wars to understand why peace matters. Join coding competitions that build careers instead of destroying lives.
 
-First, run the development server:
+## What is Wachine?
+
+Wachine shows you the dark history of real wars (World War I & II) and promotes a good kind of "war", coding competitions where you win laptops, not lose lives.
+
+**War is bad. Coding competitions are good.**
+
+## What you'll find here:
+
+### War History
+- World War I facts and impact
+- World War II lessons 
+- Real statistics about lives lost
+
+### Siege Coding Competition
+- Code for 3 months, ship projects weekly
+- Win free laptops
+- Join a community of developers
+- [Click here to join](https://hackclub.slack.com/archives/C08SKC6P85V)
+
+## How to run this website:
 
 ```bash
+# Download the code
+git clone <repository-url>
+cd wachine
+
+# Install what you need
+npm install
+
+# Start the website
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Built with:
+- Next.js (React framework)
+- TypeScript (JavaScript with types)
+- Tailwind CSS (styling)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Quick facts:
+- **World War I deaths**: 17 million people
+- **World War II deaths**: 75 million people  
+- **Siege participants**: 200+ developers participated
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Shortcuts:
+Press `Ctrl + K` to quickly join Siege
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Learn from history's mistakes. Build your future with code.
